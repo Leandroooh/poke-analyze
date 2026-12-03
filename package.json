@@ -1,0 +1,32 @@
+{
+	"name": "poke-analyze",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"packageManager": "pnpm@10.16.0",
+	"devDependencies": {
+		"@biomejs/biome": "^2.6.9",
+		"@prisma/cli-engine": "0.10.4",
+		"@types/node": "^26.6.11",
+		"prisma": "8.0.0-rc.36",
+		"ts-node": "^10.9.2",
+		"tsx": "^4.23.15",
+		"typescript": "^7.0.2"
+	},
+	"dependencies": {
+		"@prisma/client": "^7.10.1",
+		"@types/bcryptjs": "^3.0.0",
+		"fastify": "^5.12.8",
+		"fastify-jwt": "^4.2.0",
+		"pnpm": "^12.25.1",
+		"prisma": "8.0.0-rc.36",
+		"tsx": "^4.23.15",
+		"zod": "^4.6.7"
+	}
+}
