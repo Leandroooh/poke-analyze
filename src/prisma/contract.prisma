@@ -1,21 +1,29 @@
 // use prisma-8
-
 model User {
-  id        Int                @id @default(autoincrement())
+  id        String             @id @onCreate(cuid(2)) @unique
   email     String             @unique
   username  String?
-  name      String?
-  posts     Post[]
   createdAt DateTime           @default(now()) @onCreate(now())
   updatedAt temporal.UpdatedAt
 }
 
-model Post {
-  id        Int                @id @default(autoincrement())
-  title     String
-  content   String?
-  author    User               @relation(fields: [authorId], references: [id])
-  authorId  Int
-  createdAt DateTime           @default(now()) @onCreate(now())
-  updatedAt temporal.UpdatedAt
+model Teams {
+  id       String    @id @onCreate(cuid(2))
+  teamname String
+  pokemons Pokemon[]
+}
+
+model Pokemon {
+  id    String  @id @onCreate(cuid(2))
+  teams Teams[]
+}
+
+model PokemonTeams {
+  teamid    String
+  pokemonid String
+
+  team      Teams   @relation(fields: [teamid], references: [id])
+  pokemon   Pokemon @relation(fields: [pokemonid], references: [id])
+
+  @@id([pokemonid, teamid])
 }
