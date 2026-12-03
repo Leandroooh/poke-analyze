@@ -1,0 +1,10 @@
+services:
+  database:
+    image: 'postgres:17'
+    ports:
+      - 5432:5432
+
+    environment:
+      POSTGRES_USER: pokeanalyze
+      POSTGRES_PASSWORD: pikachu
+      POSTGRES_DB: poke_db

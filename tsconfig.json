@@ -8,12 +8,14 @@
       "ESNext.Collection",
       "ESNext.Temporal"
     ],
-    "module": "nodenext",
+    "module": "preserve",
     "target": "es2025",
     "types": [
       "node"
     ],
     "esModuleInterop": true,
-    "skipLibCheck": true
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true
   }
 }
